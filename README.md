@@ -35,6 +35,17 @@ Then run on Linux:
 sudo ecli run ghcr.io/eunomia-bpf/execve:latest
 ```
 
+## ecc
+
+`ecc` compiles an eBPF C program into the `package.json` that `ecli` runs. It
+uses Homebrew's `llvm` for `clang` and `llvm-strip`.
+
+```bash
+brew install ecc
+ecc minimal.bpf.c
+sudo ecli run package.json
+```
+
 ## Planned formulae
 
 - `bpftime`: blocked on stable release assets or a reviewed source-build formula.
