@@ -18,6 +18,23 @@ Then run on Linux:
 sudo agentsight top
 ```
 
+## ecli
+
+`ecli` runs CO-RE eBPF programs packaged by eunomia-bpf, from a local
+`package.json` or an OCI image. The formula installs the x86_64 Linux release
+binary.
+
+```bash
+brew tap eunomia-bpf/tap
+brew install ecli
+```
+
+Then run on Linux:
+
+```bash
+sudo ecli run ghcr.io/eunomia-bpf/execve:latest
+```
+
 ## Planned formulae
 
 - `bpftime`: blocked on stable release assets or a reviewed source-build formula.
