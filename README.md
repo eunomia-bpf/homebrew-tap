@@ -21,8 +21,8 @@ sudo agentsight top
 ## ecli
 
 `ecli` runs CO-RE eBPF programs packaged by eunomia-bpf, from a local
-`package.json` or an OCI image. The formula installs the x86_64 Linux release
-binary.
+`package.json` or an OCI image. The formula installs the Linux release binary
+for x86_64 or aarch64.
 
 ```bash
 brew tap eunomia-bpf/tap
